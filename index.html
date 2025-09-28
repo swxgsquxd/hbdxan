@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="grid"></div>
+    
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="birthday-container">
+                <h1 class="birthday-text">
+                    <span class="text-gradient">HAPPY BIRTHDAY</span>
+                </h1>
+                <p class="subtitle">
+                    <span class="text-gradient-secondary">Wishing you a very very very happy birthday my love!!</span>
+                </p>
+                <div class="text-reflection"></div>
+            </div>
+            
+            <div class="interactive-elements">
+                <div class="floating-particles" id="particles"></div>
+                <div class="glow-effect"></div>
+            </div>
+            
+            <div class="video-gallery">
+                <div class="video-container">
+                    <video class="birthday-video" controls autoplay loop>
+                        <source src="https://media.discordapp.net/attachments/1208093975811068013/1421601953078837341/New_Project_169_AD86508.mp4?ex=68daf2fd&is=68d9a17d&hm=127da16f7c412c0de9086a2cc95d742f79afd0579dc55c39a2dd567c811fa71b&" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="video-placeholder" style="display: none;">
+                        <p>Video will appear here</p>
+                    </div>
+                    <button class="unmute-button" id="unmuteButton">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="video-tabs">
+                    <button class="video-tab active" data-video="0">1</button>
+                    <button class="video-tab" data-video="1">2</button>
+                    <button class="video-tab" data-video="2">3</button>
+                    <button class="video-tab" data-video="3">4</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <canvas id="fireworks"></canvas>
+    
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://esm.sh/three@0.158.0",
+            "three/addons/": "https://esm.sh/three@0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
